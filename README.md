@@ -1,0 +1,1 @@
+This is a basic implimentation of an Auto Encoder written in pyTorch for tabular data. It accepts both continuous and descrete categorical features.
